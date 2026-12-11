@@ -28,10 +28,10 @@
     "// targets": "to see all targets run: nx show project @pettzi/api-catalogs --web"
   },
   "dependencies": {
-    "@aws-sdk/client-dynamodb": "^3.1000.0",
-    "@aws-sdk/lib-dynamodb": "^3.1000.0",
+    "@aws-sdk/client-dynamodb": "^3.1187.0",
+    "@aws-sdk/lib-dynamodb": "^3.1187.0",
     "tslib": "^2.3.0",
-    "@types/aws-lambda": "^8.10.161",
+    "@types/aws-lambda": "^8.10.164",
     "@pettzi/domain-model": "file:../domain-model",
     "@pettzi/utils-dynamo": "file:../utils-dynamo"
   }
