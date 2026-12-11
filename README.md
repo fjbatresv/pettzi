@@ -1,6 +1,6 @@
 # PETTZI
 
-[Ver landing bilingüe](https://fjbatresv.github.io/pettzi/) · Portfolio de arquitectura y producto
+[Ver landing bilingüe](https://pettzi.fjbatresv.com/) · Portfolio de arquitectura y producto
 
 [![Status](https://img.shields.io/badge/status-public_reference-4c1?style=flat-square)](./README.md)
 [![Portfolio](https://img.shields.io/badge/purpose-portfolio-6f42c1?style=flat-square)](./README.md)

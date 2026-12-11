@@ -23,7 +23,12 @@ for (const [path, language] of pages) {
     description && description.length >= 70 && description.length <= 160,
     `${path}: description length`,
   );
-  assert.match(html, /rel="canonical" href="https:\/\//, `${path}: canonical`);
+  assert.match(
+    html,
+    /rel="canonical" href="https:\/\/pettzi\.fjbatresv\.com\//,
+    `${path}: canonical must use the custom domain`,
+  );
+  assert.doesNotMatch(html, /fjbatresv\.github\.io/, `${path}: GitHub Pages URL`);
   for (const locale of ['en', 'es', 'x-default'])
     assert.match(
       html,
@@ -137,8 +142,9 @@ assert.doesNotMatch(notFound, /rel="canonical"/);
 const sitemap = readFileSync('dist/landing/sitemap.xml', 'utf8');
 assert.match(sitemap, /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
 assert.match(sitemap, /hreflang="es"/);
+assert.doesNotMatch(sitemap, /fjbatresv\.github\.io/);
 assert.match(
   readFileSync('dist/landing/robots.txt', 'utf8'),
-  /Sitemap: https:\/\/fjbatresv\.github\.io\/pettzi\/sitemap\.xml/,
+  /Sitemap: https:\/\/pettzi\.fjbatresv\.com\/sitemap\.xml/,
 );
 console.log('Landing SEO, metadata, locale parity, and asset checks passed.');
